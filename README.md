@@ -6,13 +6,13 @@ I build practical, easy-to-use apps for clinics, patients, farmers and community
 
 ### Health and clinic
 - **[OPD Clinic Record](https://github.com/drajaytripathi/opd-clinic-record-app)**: fast daily OPD register on the phone, Excel export, Google Drive upload, optional voice and prescription-photo entry.
-- **[OPD Drug Directory](https://github.com/drajaytripathi/opd-drug-directory)**: offline keyword-to-keyword drug directory for the outpatient clinic.
-- **[OPD Memory Assist](https://github.com/drajaytripathi/opd-memory-assist)**: Android helper for quick clinical recall in the OPD.
+- **[OPD Drug Directory](https://github.com/drajaytripathi/opd-drug-directory)**: fast offline lookup of drugs, diseases and symptoms, with your own linked notes.
+- **[OPD Memory Assist](https://github.com/drajaytripathi/opd-memory-assist)**: offline "associative memory" for the OPD: link diseases, drugs, brands and reminders, and see the connections in one tap.
 - **[Divyangjan Calculator](https://github.com/drajaytripathi/divyangjan-calculator)**: offline disability-percentage calculator implementing the RPwD Act 2016 assessment guidelines (S.O. 1338(E), 2024).
 
 ### Community and everyday apps
 - **[Mandi Online](https://github.com/drajaytripathi/mandi-online)**: buy and sell grain and crops directly, with district search, mandi price board and 10 Indian languages.
-- **[Bookmark Brain](https://github.com/drajaytripathi/bookmark-brain-public-app)**: personal bookmark library app for Android.
+- **[Bookmark Brain](https://github.com/drajaytripathi/bookmark-brain-public-app)**: one tidy, searchable library for a messy pile of bookmarks, with optional AI sorting using your own key.
 - **[Sun Piano Duo](https://github.com/drajaytripathi/sun-piano-duo)**: fork of the open-source Sun Piano with two stacked keyboards on tablets.
 
 ### Websites
