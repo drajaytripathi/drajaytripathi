@@ -1,6 +1,6 @@
 # Dr. Ajay Tripathi
 
-I build practical, easy-to-use apps for clinics, patients, farmers and community work: mostly Android, mostly offline-first, with data kept on the user's own device.
+Board-certified MD in Internal Medicine who builds working clinical tools. Web and app development is my hobby: for personal use, and for philanthropic and community projects. Most apps are Android, offline-first, with data kept on the user's own device.
 
 ## Projects
 
