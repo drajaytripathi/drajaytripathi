@@ -2,7 +2,7 @@
 
 Board-certified MD in Internal Medicine who builds working clinical tools. Web and app development is my hobby: for personal use, and for philanthropic and community projects. Most apps are Android, offline-first, with data kept on the user's own device.
 
-**Publications:** 8 peer-reviewed papers in internal medicine, including COVID-19 outcomes, liver function in COVID-19, Wellens syndrome and mixed connective tissue disease, and medical education. Full list on [ORCID 0000-0002-0992-2015](https://orcid.org/0000-0002-0992-2015).
+**Publications:** 8 published papers in internal medicine, including COVID-19 outcomes, liver function in COVID-19, Wellens syndrome and mixed connective tissue disease, and medical education. Full list on [ORCID 0000-0002-0992-2015](https://orcid.org/0000-0002-0992-2015).
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/dr-ajay-tripathi)
 
